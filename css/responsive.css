@@ -1,0 +1,241 @@
+
+
+/* Mobile */
+@media (max-width: 575.98px) {
+
+    /* home section */
+    #home  {
+        text-align: center;
+        
+    }
+    #home h1 {
+        font-size: 2rem;
+        margin-top: 40px;
+    }
+
+     #home p {
+        font-size: .8rem;
+        
+    }
+
+    #home button {
+        width: 100% !important;
+        margin-bottom: 13px;
+        font-size: .8rem;
+        padding: 20px;
+    }
+
+     #home .image-container  {
+        margin-top: 50px;
+        
+    }
+
+
+    #home .image-container img {
+   height: 270px;
+   
+}
+
+
+/* team section */
+#team .team-card {
+    width: 100%;
+}
+  /* conatct section */
+   #contact .d-flex  {
+    flex-wrap: wrap;
+
+}
+
+ #contact .d-flex .contact-content {
+    width: 100%;
+ }
+
+  #contact .d-flex .contact-content div.fname,
+    #contact .d-flex .contact-content div.lname{
+    width: 100% !important;
+ }
+
+
+ /* footer */
+
+ #footer .container .d-flex {
+    flex-wrap: wrap;
+}
+ #footer .container .d-flex div{
+    width: 100% !important;
+}
+ 
+ #footer .container .d-flex h3{
+    font-size: 1.2rem !important;
+}
+ 
+ #footer .container .d-flex ul li a,
+ #footer .container .d-flex p{
+    font-size: .8rem !important;
+}
+ 
+
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+
+
+        /* home section */
+        #home {
+            text-align: center;
+        }
+   
+    #home h1 {
+        font-size: 3rem;
+        margin-top: 40px;
+    }
+
+     #home p {
+        font-size: 1rem;
+        
+    }
+
+    #home button {
+      
+        font-size: 1rem;
+        padding: 20px;
+    }
+
+     #home .image-container  {
+        margin-top: 50px;
+        
+    }
+
+
+    #home .image-container img {
+   height: 350px;
+
+   
+}
+
+/* **********/
+
+/* team section */
+#team .team-card {
+    width: 100% !important;
+}
+
+  /* conatct section */
+    
+   #contact .d-flex  {
+    flex-wrap: wrap;
+
+}
+
+ #contact .d-flex .contact-content {
+    width: 100%;
+ }
+  #contact .d-flex .contact-content div.fname,
+    #contact .d-flex .contact-content div.lname{
+    width: 100% !important;
+ }
+
+
+ /* footer */
+
+ #footer .container .d-flex {
+    flex-wrap: wrap;
+}
+ #footer .container .d-flex div{
+    width: calc((100% - 1rem) / 2);
+}
+ 
+ #footer .container .d-flex h3{
+    font-size: 1.5rem !important;
+}
+ 
+ #footer .container .d-flex ul li a,
+ #footer .container .d-flex p{
+    font-size: .9rem !important;
+}
+
+}
+
+/* Laptop */
+@media (max-width: 992px) {
+
+    
+        /* home section */
+        #home {
+            text-align: center;
+        }
+   
+        #home h1 {
+            font-size: 3rem;
+            margin-top: 40px;
+        }
+
+        #home p {
+            font-size: 1rem;
+            
+        }
+
+        #home button {
+        
+            font-size: 1rem;
+            padding: 20px;
+        }
+
+     #home .image-container  {
+        margin-top: 50px;
+        
+    }
+
+
+   #team .team-card {
+    width: calc((100% - 3rem) / 2);
+   }
+
+
+     /* conatct section */
+   #contact .d-flex  {
+    flex-wrap: wrap;
+
+}
+
+ #contact .d-flex .contact-content {
+    width: 100%;
+ }
+   #contact .d-flex .contact-content div.fname,
+    #contact .d-flex .contact-content div.lname{
+    width: 100% !important;
+
+ }
+ /* footer */
+
+ #footer .container .d-flex {
+    flex-wrap: wrap;
+}
+ #footer .container .d-flex div{
+    width: calc((100% - 1rem) / 2);
+}
+ 
+ #footer .container .d-flex h3{
+    font-size: 1.5rem !important;
+}
+ 
+ #footer .container .d-flex ul li a,
+ #footer .container .d-flex p{
+    font-size: .9rem !important;
+}
+
+.copyright  .d-flex {
+    flex-wrap: wrap;
+}
+
+.copyright  .d-flex div ,
+.copyright  .d-flex p{
+    width: 100% !important;
+    font-size: .9rem !important;
+
+}
+
+}
+
