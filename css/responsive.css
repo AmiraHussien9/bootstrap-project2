@@ -2,79 +2,49 @@
 
 /* Mobile */
 @media (max-width: 575.98px) {
+    
+        h2.second-heading,
+        h2 span {
+            font-size: 25px !important;
+            
+        }
+
+        .heading-text {
+            width: 100% !important;
+            font-size: 15px !important;
+        }
 
     /* home section */
-    #home  {
-        text-align: center;
+    #home h1 {
+        font-size: 35px;
+        margin-bottom: 20px;
         
     }
-    #home h1 {
-        font-size: 2rem;
+  
+    
+
+    #home .home-btns button {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+    #home .home-image .image {
+        width: 100% !important;
         margin-top: 40px;
     }
 
-     #home p {
-        font-size: .8rem;
-        
-    }
-
-    #home button {
-        width: 100% !important;
-        margin-bottom: 13px;
-        font-size: .8rem;
-        padding: 20px;
-    }
-
-     #home .image-container  {
-        margin-top: 50px;
-        
-    }
-
-
-    #home .image-container img {
-   height: 270px;
-   
+    /* technology section */
+    .tech-tabs .nav-link i {
+    font-size: 15px !important;
+    margin-right: 10px !important;
+}
+.tech-tabs .nav-link span{
+    font-size: 16px !important;
 }
 
-
-/* team section */
-#team .team-card {
-    width: 100%;
+    
+footer .footer-top.d-flex p {
+    font-size: 14px;
 }
-  /* conatct section */
-   #contact .d-flex  {
-    flex-wrap: wrap;
-
-}
-
- #contact .d-flex .contact-content {
-    width: 100%;
- }
-
-  #contact .d-flex .contact-content div.fname,
-    #contact .d-flex .contact-content div.lname{
-    width: 100% !important;
- }
-
-
- /* footer */
-
- #footer .container .d-flex {
-    flex-wrap: wrap;
-}
- #footer .container .d-flex div{
-    width: 100% !important;
-}
- 
- #footer .container .d-flex h3{
-    font-size: 1.2rem !important;
-}
- 
- #footer .container .d-flex ul li a,
- #footer .container .d-flex p{
-    font-size: .8rem !important;
-}
- 
 
 }
 
@@ -83,159 +53,120 @@
 
 
         /* home section */
-        #home {
-            text-align: center;
-        }
-   
-    #home h1 {
-        font-size: 3rem;
-        margin-top: 40px;
-    }
 
-     #home p {
-        font-size: 1rem;
-        
-    }
+        /* tsetiomnials */
 
-    #home button {
-      
-        font-size: 1rem;
-        padding: 20px;
-    }
-
-     #home .image-container  {
-        margin-top: 50px;
-        
-    }
-
-
-    #home .image-container img {
-   height: 350px;
-
-   
-}
-
-/* **********/
-
-/* team section */
-#team .team-card {
-    width: 100% !important;
-}
-
-  /* conatct section */
+.carousel-inner .card  > div:first-of-type {
     
-   #contact .d-flex  {
-    flex-wrap: wrap;
+    flex-direction: column;
+    align-items: start !important;
+    justify-content: left !important;
+}
+      
 
+.carousel-inner .badge {
+    margin-top: 15px !important;
+    padding: 10px 20px !important;
+}
+.test-icon {
+    
+    width: 55px;
+    height: 55px;
+   
 }
 
- #contact .d-flex .contact-content {
-    width: 100%;
- }
-  #contact .d-flex .contact-content div.fname,
-    #contact .d-flex .contact-content div.lname{
+.test-icon i svg {
+    width: 18px;
+}
+.carousel-inner h3.fs-5 {
+    font-size: 18px !important;
+    line-height: 1.2 !important;
+}
+
+.carousel-inner .text-end {
+    display: none !important;
+}
+
+
+/* faQ section */
+.accordion {
     width: 100% !important;
- }
-
-
- /* footer */
-
- #footer .container .d-flex {
-    flex-wrap: wrap;
-}
- #footer .container .d-flex div{
-    width: calc((100% - 1rem) / 2);
-}
- 
- #footer .container .d-flex h3{
-    font-size: 1.5rem !important;
-}
- 
- #footer .container .d-flex ul li a,
- #footer .container .d-flex p{
-    font-size: .9rem !important;
 }
 
+/* contact section */
+#contact input {
+    width: 100% !important ;
 }
+
+
+    #contact .range label {
+
+    margin-top: 10px !important;
+}
+
+#contact .checkcon {
+    align-items: start !important;
+}
+
+footer .footer-top.d-flex {
+    flex-direction: column !important;
+}
+}
+
 
 /* Laptop */
 @media (max-width: 992px) {
 
-    
-        /* home section */
-        #home {
-            text-align: center;
-        }
-   
-        #home h1 {
-            font-size: 3rem;
-            margin-top: 40px;
-        }
-
-        #home p {
-            font-size: 1rem;
-            
-        }
-
-        #home button {
-        
-            font-size: 1rem;
-            padding: 20px;
-        }
-
-     #home .image-container  {
-        margin-top: 50px;
-        
+    #home .home-btns button {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+    #home .home-image .image {
+        width: 100% !important;
+        margin-top: 40px;
     }
 
-
-   #team .team-card {
-    width: calc((100% - 3rem) / 2);
-   }
-
-
-     /* conatct section */
-   #contact .d-flex  {
+    /* technology section */
+    .tech-tabs {
+    display: flex;
     flex-wrap: wrap;
-
+    justify-content: center;
+    gap: 10px;
 }
 
- #contact .d-flex .contact-content {
-    width: 100%;
- }
-   #contact .d-flex .contact-content div.fname,
-    #contact .d-flex .contact-content div.lname{
+.tech-tabs .nav-item {
+    flex: 0 0 calc(50% - 10px); 
+}
+
+.tech-tabs .nav-link {
+    width: max-content;
+    justify-content: center;
+}
+
+/* testimonials */
+.carousel-inner {
     width: 100% !important;
+}
+     
 
- }
- /* footer */
 
- #footer .container .d-flex {
-    flex-wrap: wrap;
-}
- #footer .container .d-flex div{
-    width: calc((100% - 1rem) / 2);
-}
- 
- #footer .container .d-flex h3{
-    font-size: 1.5rem !important;
-}
- 
- #footer .container .d-flex ul li a,
- #footer .container .d-flex p{
-    font-size: .9rem !important;
+/* header */
+
+#navbar {
+    background-color: #fff !important;
 }
 
-.copyright  .d-flex {
-    flex-wrap: wrap;
-}
+ .navbar .dropdown{
+        position: relative;
+    }
 
-.copyright  .d-flex div ,
-.copyright  .d-flex p{
-    width: 100% !important;
-    font-size: .9rem !important;
-
-}
-
+    .navbar .dropdown-menu{
+        position: static !important;
+        width: 100% !important;
+        margin-top: 10px;
+        max-height: 60vh !important;
+        overflow-y: auto !important;
+        overflow-x: hidden !important;
+    }
 }
 
